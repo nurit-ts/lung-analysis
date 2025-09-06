@@ -1,0 +1,17 @@
+variable_name	include	category	description
+age_at_transplant	True	Demographics	Patient age at transplantation
+sex	True	Demographics	Patient sex (Male/Female)
+underlying_disease	True	Disease	Primary lung disease diagnosis
+obstructive_vs_restrictive	True	Disease	Disease phenotype classification
+las_at_transplant	True	Allocation	Lung Allocation Score at transplant
+cas_at_transplant	False	Allocation	Composite Allocation Score (may be collinear with LAS)
+blood_type	True	Physical	Blood type (A, B, AB, O)
+body_size	True	Physical	Body size/BMI
+diabetes	True	Comorbidities	Diabetes mellitus
+hypertension	True	Comorbidities	Hypertension
+renal_dysfunction	True	Comorbidities	Renal dysfunction
+race	False	Demographics	Patient race/ethnicity
+insurance_type	False	Socioeconomic	Insurance type
+transplant_center	False	Institutional	Transplant center identifier
+waitlist_time	False	Process	Time on waitlist
+previous_transplant	False	History	Previous solid organ transplant

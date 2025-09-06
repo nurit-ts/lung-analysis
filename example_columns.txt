@@ -1,0 +1,7 @@
+age_at_transplant
+sex
+underlying_disease
+las_at_transplant
+blood_type
+diabetes
+hypertension
